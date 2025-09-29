@@ -1,0 +1,45 @@
+<!doctype html>
+<html lang="ro">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Telefon cu aplicații</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="phone">
+    <div class="screen">
+      <!-- Nume animat + link -->
+      <a href="https://www.exemplu.com" target="_blank" class="username">
+        <span>D</span><span>a</span><span>r</span><span>y</span><span>i</span><span>u</span><span>s</span>
+      </a>
+
+      <!-- Ceas -->
+      <div class="clock" id="clock">00:00:00</div>
+
+      <!-- Aplicații -->
+      <div class="apps">
+        <a class="app instagram" href="https://www.instagram.com/daryius.s" target="_blank">
+          <img src="instagram.png" alt="Instagram">
+          <span class="app-name">Instagram</span>
+        </a>
+        <a class="app facebook" href="https://www.facebook.com/@DaryiusST" target="_blank">
+          <img src="facebook.png" alt="Facebook">
+          <span class="app-name">Facebook</span>
+        </a>
+        <a class="app youtube" href="https://www.youtube.com/" target="_blank">
+          <img src="youtube.png" alt="YouTube">
+          <span class="app-name">YouTube</span>
+        </a>
+      </div>
+
+      <!-- Buton Home -->
+      <div class="home-button">
+        <button onclick="goHome()"></button>
+      </div>
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>

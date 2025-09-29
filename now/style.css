@@ -1,0 +1,148 @@
+body {
+  font-family: Arial, sans-serif;
+  background: url("iphone.png") no-repeat center center;
+  background-size: contain; /* imagine mai mică, proporțională */
+  color: #fff;
+  text-align: center;
+  height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  margin: 0;
+}
+
+.phone {
+  width: 350px;
+  height: 700px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  
+  box-shadow: 0 20px 40px rgba(0,0,0,0.8); /* umbra telefonului */
+  border-radius: 30px;
+  background: rgba(209, 209, 209, 0.2); /* semi-transparent pentru efect 3D */
+}
+
+.screen {
+  position: relative; /* pentru poziționarea numelui */
+  width: 100%;
+  height: 100%;
+  background: rgba(0, 0, 0, 0);
+  border-radius: 20px;
+  padding: 20px;
+  box-sizing: border-box;
+  color: #fff;
+  text-align: center;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+}
+
+/* Numele tău sus */
+.username {
+  position: absolute;
+  top: 50px;
+  left: 140px;
+  font-size: 14px;
+  font-weight: bold;
+  color: #fff;
+}
+
+.username span {
+  display: inline-block;
+  font-size: 20px;
+  font-weight: bold;
+  color: #ffffff;
+  text-shadow: 0 0 5px #0044ff, 0 0 10px #00aeff, 0 0 20px #12bcff;
+  animation: wave 3.0s infinite;
+}
+
+/* Delay pentru fiecare literă */
+.username span:nth-child(1) { animation-delay: 0s; }
+.username span:nth-child(2) { animation-delay: 0.1s; }
+.username span:nth-child(3) { animation-delay: 0.2s; }
+.username span:nth-child(4) { animation-delay: 0.3s; }
+.username span:nth-child(5) { animation-delay: 0.4s; }
+.username span:nth-child(6) { animation-delay: 0.5s; }
+.username span:nth-child(7) { animation-delay: 0.6s; }
+
+/* Keyframes wave + glow */
+@keyframes wave {
+  0% {
+    transform: translateY(0px);
+    text-shadow: 0 0 5px #0077ff, 0 0 10px #0077ff, 0 0 20px #ff00dd;
+  }
+  50% {
+    transform: translateY(-8px);
+    text-shadow: 0 0 10px #f5d000, 0 0 20px #f5d000, 0 0 30px #ff00dd;
+  }
+  100% {
+    transform: translateY(0px);
+    text-shadow: 0 0 5px #ff00f2, 0 0 10px #ff00f2, 0 0 20px #ff00dd;
+  }
+}
+
+/* Ceasul centrat */
+.clock {
+  font-size: 1rem;
+  font-weight: bold;
+  margin-bottom: 20px;
+  color: #ffffff;
+  margin-top:-16%;
+}
+
+/* Aplicațiile */
+.apps {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 40px;
+  justify-items: center;
+}
+
+.app {
+  width: 70px;
+  height: 70px;
+  border-radius: 20px;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  transition: transform 0.3s ease;
+}
+
+.app img {
+  width: 100%;
+  height: 100%;
+  border-radius: 20px;
+  margin-bottom: 5px;
+}
+
+.app-name {
+  font-size: 12px;
+  color: #000000;
+  text-align: center;
+}
+
+.app:hover {
+  transform: scale(1.2);
+}
+
+/* Buton Home jos */
+.home-button {
+  margin-top: 0%;
+}
+
+.home-button button {
+  padding: 2px 100px;
+  font-size: 16px;
+  border-radius: 15px;
+  border: none;
+  background-color: #000000;
+  color: #fff;
+  cursor: pointer;
+  transition: transform 0.2s;
+}
+
+.home-button button:hover {
+  transform: scale(1.1);
+}
